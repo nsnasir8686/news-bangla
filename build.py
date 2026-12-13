@@ -64,6 +64,9 @@ h2.sect{font-size:24px;margin:30px 0 14px;border-left:5px solid var(--red);paddi
 article{background:var(--card);border-radius:10px;padding:26px;box-shadow:0 1px 5px #0002;max-width:820px;margin:auto}
 article h1{font-size:32px;line-height:1.4;margin:6px 0 10px}
 article img.main{width:100%;border-radius:8px;margin:14px 0}
+article video.main{width:100%;max-height:640px;background:#000;border-radius:8px;margin:14px 0}
+.playbadge{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:52px;color:#fff;text-shadow:0 2px 10px #000a}
+.card .thumb{position:relative}.card .thumb img{width:100%;height:175px;object-fit:cover;display:block}
 article p{font-size:18px;line-height:1.9}
 .share{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .share a,.share button{border:none;cursor:pointer;color:#fff;padding:8px 16px;border-radius:22px;font-family:inherit;font-size:14px;font-weight:600}
@@ -137,8 +140,9 @@ def page(title, body, root='', desc=None, ogimg=None, url=None):
 {JS}</body></html>"""
 
 def card(a, root=''):
+    badge = '<span class="playbadge">▶</span>' if a.get('video') else ''
     return f"""<a class="card" data-search="{esc(a['headline']+' '+a['category'])}" href="{root}news/{a['slug']}.html">
-<img src="{root}{a['image']}" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="{root}{a['image']}" alt="" loading="lazy">{badge}</span><div class="pad">
 <span class="cat">{esc(a['category'])}</span><h3>{esc(a['headline'])}</h3>
 <div class="meta">{esc(a['date'])}</div></div></a>"""
 
@@ -180,10 +184,13 @@ for a in arts:
 <a class="sh-wa" target="_blank" rel="noopener" href="https://wa.me/?text={t}%20{u}">WhatsApp</a>
 <a class="sh-x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text={t}&url={u}">X</a>
 <button class="sh-cp" onclick="copyLink(this)">🔗 লিংক কপি</button></div>"""
+    media = (f'<video class="main" controls preload="metadata" poster="../{a["image"]}">'
+             f'<source src="../{a["video"]}" type="video/mp4">আপনার ব্রাউজারে ভিডিও চলছে না।</video>'
+             if a.get('video') else f'<img class="main" src="../{a["image"]}" alt="">')
     b = f"""<article><span class="cat">{esc(a['category'])}</span>
 <h1>{esc(a['headline'])}</h1>
 <div class="meta">নিউজ বাংলা ডেস্ক | {esc(a['date'])}</div>{share}
-<img class="main" src="../{a['image']}" alt="">{paras}
+{media}{paras}
 <p><b>— নিউজ বাংলা</b></p>{share}</article>
 <h2 class="sect">সম্পর্কিত খবর</h2><div class="grid">{relhtml}</div>"""
     open(os.path.join(BASE, 'news', a['slug'] + '.html'), 'w', encoding='utf-8').write(

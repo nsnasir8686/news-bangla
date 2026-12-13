@@ -55,6 +55,9 @@ h2.sect{font-size:24px;margin:30px 0 14px;border-left:5px solid var(--red);paddi
 article{background:var(--card);border-radius:10px;padding:26px;box-shadow:0 1px 5px #0002;max-width:820px;margin:auto}
 article h1{font-size:32px;line-height:1.4;margin:6px 0 10px}
 article img.main{width:100%;border-radius:8px;margin:14px 0}
+article video.main{width:100%;max-height:640px;background:#000;border-radius:8px;margin:14px 0}
+.playbadge{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:52px;color:#fff;text-shadow:0 2px 10px #000a}
+.card .thumb{position:relative}.card .thumb img{width:100%;height:175px;object-fit:cover;display:block}
 article p{font-size:18px;line-height:1.9}
 .share{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .share a,.share button{border:none;cursor:pointer;color:#fff;padding:8px 16px;border-radius:22px;font-family:inherit;font-size:14px;font-weight:600}
@@ -96,90 +99,93 @@ footer .cols{grid-template-columns:1fr}article{padding:18px}article h1{font-size
 <div id="noresult">কোনো খবর পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</div>
 <h2 class="sect" id="latest">সর্বশেষ</h2>
 <div class="grid"><a class="card" data-search="ইয়েমেনে কারাগারে বিমান হামলায় নিহত ৫৫, আহত ২৭: হুতিদের দাবি আন্তর্জাতিক" href="news/yemen-saada-prison-strike-55-killed.html">
-<img src="images/yemen-saada-strike.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/yemen-saada-strike.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>ইয়েমেনে কারাগারে বিমান হামলায় নিহত ৫৫, আহত ২৭: হুতিদের দাবি</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="বরগুনায় মাদক অভিযানে পুলিশের ওপর হামলা, এসআইকে কুপিয়ে পিস্তল ছিনতাই বাংলাদেশ" href="news/barguna-police-attack-pistol-snatched.html">
-<img src="images/barguna-police-attack.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/barguna-police-attack.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>বরগুনায় মাদক অভিযানে পুলিশের ওপর হামলা, এসআইকে কুপিয়ে পিস্তল ছিনতাই</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="মোহাম্মদপুরে আসিফ মাহমুদের গাড়িতে পেট্রোলবোমা, অল্পের জন্য রক্ষা, গ্রেপ্তার ১ বাংলাদেশ" href="news/asif-mahmud-car-petrol-bomb-mohammadpur.html">
-<img src="images/asif-mahmud-petrol-bomb.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/asif-mahmud-petrol-bomb.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>মোহাম্মদপুরে আসিফ মাহমুদের গাড়িতে পেট্রোলবোমা, অল্পের জন্য রক্ষা, গ্রেপ্তার ১</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="নিহত চীনা অভিবাসীর বিচার দাবিতে যুক্তরাষ্ট্রজুড়ে হাজারো মানুষের বিক্ষোভ আন্তর্জাতিক" href="news/jacky-liang-rallies-us.html">
-<img src="images/jacky-liang-rally.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/jacky-liang-rally.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>নিহত চীনা অভিবাসীর বিচার দাবিতে যুক্তরাষ্ট্রজুড়ে হাজারো মানুষের বিক্ষোভ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="তেল আবিবে পাল্টাপাল্টি বিক্ষোভ, গ্রেপ্তার ৩০, আহত ৫ পুলিশ আন্তর্জাতিক" href="news/tel-aviv-rival-rallies-eisenkot.html">
-<img src="images/tel-aviv-rival-rallies.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/tel-aviv-rival-rallies.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>তেল আবিবে পাল্টাপাল্টি বিক্ষোভ, গ্রেপ্তার ৩০, আহত ৫ পুলিশ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="তেল আবিবে মহাসড়ক অবরোধ, বেন-গভিরের ওপর পুলিশের ওয়াটার ক্যানন আন্তর্জাতিক" href="news/tel-aviv-ben-gvir-water-cannon.html">
-<img src="images/tel-aviv-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/tel-aviv-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>তেল আবিবে মহাসড়ক অবরোধ, বেন-গভিরের ওপর পুলিশের ওয়াটার ক্যানন</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="জার্মানিতে কট্টর ডানপন্থী AfD-র বিরুদ্ধে ৪০ শহরে লাখো মানুষের বিক্ষোভ আন্তর্জাতিক" href="news/germany-afd-protests-130000.html">
-<img src="images/germany-afd-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/germany-afd-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>জার্মানিতে কট্টর ডানপন্থী AfD-র বিরুদ্ধে ৪০ শহরে লাখো মানুষের বিক্ষোভ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="জেলেনস্কিকে মস্কো গিয়ে শান্তি চুক্তির চাপ ট্রাম্পের, উত্তপ্ত ৫০ মিনিটের ফোনালাপ আন্তর্জাতিক" href="news/trump-presses-zelenskyy-moscow-peace-talks.html">
-<img src="images/trump-zelenskyy-call.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/trump-zelenskyy-call.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>জেলেনস্কিকে মস্কো গিয়ে শান্তি চুক্তির চাপ ট্রাম্পের, উত্তপ্ত ৫০ মিনিটের ফোনালাপ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="রোমে জীবনযাত্রার ব্যয় নিয়ে বিশাল বিক্ষোভ, পুলিশের জলকামান ও সংঘর্ষ আন্তর্জাতিক" href="news/rome-protest-water-cannon-clashes.html">
-<img src="images/rome-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/rome-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>রোমে জীবনযাত্রার ব্যয় নিয়ে বিশাল বিক্ষোভ, পুলিশের জলকামান ও সংঘর্ষ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="শাটডাউন এড়াতে ব্যয় বিলে সই ট্রাম্পের, অর্থায়ন বাড়ল মার্চ পর্যন্ত আন্তর্জাতিক" href="news/trump-signs-spending-bill-shutdown-averted.html">
-<img src="images/trump-spending-bill.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/trump-spending-bill.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>শাটডাউন এড়াতে ব্যয় বিলে সই ট্রাম্পের, অর্থায়ন বাড়ল মার্চ পর্যন্ত</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="রাতের ঢাকায় পাঁচ এলাকায় ককটেল বিস্ফোরণ, আতঙ্কে রাজধানী বাংলাদেশ" href="news/dhaka-cocktail-blasts-five-areas.html">
-<img src="images/dhaka-cocktail-blasts.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/dhaka-cocktail-blasts.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>রাতের ঢাকায় পাঁচ এলাকায় ককটেল বিস্ফোরণ, আতঙ্কে রাজধানী</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="যুক্তরাজ্যের পারমাণবিক গবেষণা সংস্থায় সাইবার হামলা, বন্ধ ইমেইল-টিমস সেবা আন্তর্জাতিক" href="news/uk-atomic-cyber-incident.html">
-<img src="images/uk-atomic-cyber.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/uk-atomic-cyber.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>যুক্তরাজ্যের পারমাণবিক গবেষণা সংস্থায় সাইবার হামলা, বন্ধ ইমেইল-টিমস সেবা</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a></div><h2 class="sect" id="bangladesh">বাংলাদেশ</h2><div class="grid"><a class="card" data-search="বরগুনায় মাদক অভিযানে পুলিশের ওপর হামলা, এসআইকে কুপিয়ে পিস্তল ছিনতাই বাংলাদেশ" href="news/barguna-police-attack-pistol-snatched.html">
-<img src="images/barguna-police-attack.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/barguna-police-attack.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>বরগুনায় মাদক অভিযানে পুলিশের ওপর হামলা, এসআইকে কুপিয়ে পিস্তল ছিনতাই</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="মোহাম্মদপুরে আসিফ মাহমুদের গাড়িতে পেট্রোলবোমা, অল্পের জন্য রক্ষা, গ্রেপ্তার ১ বাংলাদেশ" href="news/asif-mahmud-car-petrol-bomb-mohammadpur.html">
-<img src="images/asif-mahmud-petrol-bomb.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/asif-mahmud-petrol-bomb.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>মোহাম্মদপুরে আসিফ মাহমুদের গাড়িতে পেট্রোলবোমা, অল্পের জন্য রক্ষা, গ্রেপ্তার ১</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="রাতের ঢাকায় পাঁচ এলাকায় ককটেল বিস্ফোরণ, আতঙ্কে রাজধানী বাংলাদেশ" href="news/dhaka-cocktail-blasts-five-areas.html">
-<img src="images/dhaka-cocktail-blasts.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/dhaka-cocktail-blasts.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>রাতের ঢাকায় পাঁচ এলাকায় ককটেল বিস্ফোরণ, আতঙ্কে রাজধানী</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="ফরিদপুরে পাঁচ জায়গায় বোমাসদৃশ বস্তুর বিস্ফোরণ, শিশু নিহত, আহত ২ বাংলাদেশ" href="news/faridpur-explosion-child-killed.html">
-<img src="images/faridpur-explosion.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/faridpur-explosion.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>ফরিদপুরে পাঁচ জায়গায় বোমাসদৃশ বস্তুর বিস্ফোরণ, শিশু নিহত, আহত ২</h3>
 <div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="গ্যাং দমনে হাইতি যাচ্ছে বাংলাদেশের ৩১৭ সেনা-পুলিশ, ১৪ ডিসেম্বর যাত্রা বাংলাদেশ" href="news/haiti-317-contingent.html">
-<img src="images/haiti.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/haiti.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>গ্যাং দমনে হাইতি যাচ্ছে বাংলাদেশের ৩১৭ সেনা-পুলিশ, ১৪ ডিসেম্বর যাত্রা</h3>
 <div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="৩০ বছরের গঙ্গা চুক্তি শেষ আজ, নতুন চুক্তি ছাড়াই শুষ্ক মৌসুমের মুখে দেশ বাংলাদেশ" href="news/ganges-treaty-expires.html">
-<img src="images/ganges.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/ganges.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>৩০ বছরের গঙ্গা চুক্তি শেষ আজ, নতুন চুক্তি ছাড়াই শুষ্ক মৌসুমের মুখে দেশ</h3>
 <div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="২২ হাজার ফুট ওপরে রহস্যময় বস্তু! আকাশেই ভূপাতিত করল বাংলাদেশ বিমানবাহিনী বাংলাদেশ" href="news/ufo-shot-down-bangladesh.html">
-<img src="images/ufo.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/ufo.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>২২ হাজার ফুট ওপরে রহস্যময় বস্তু! আকাশেই ভূপাতিত করল বাংলাদেশ বিমানবাহিনী</h3>
 <div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="হাদি গুলিবিদ্ধ হওয়ার এক বছর, বিচার এখনো শুরু হয়নি, তদন্ত প্রতিবেদন পেছাল ২২ বার বাংলাদেশ" href="news/hadi-one-year-no-trial.html">
-<img src="images/hadi.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/hadi.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">বাংলাদেশ</span><h3>হাদি গুলিবিদ্ধ হওয়ার এক বছর, বিচার এখনো শুরু হয়নি, তদন্ত প্রতিবেদন পেছাল ২২ বার</h3>
 <div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a></div><h2 class="sect" id="world">বিশ্ব</h2><div class="grid"><a class="card" data-search="গ্যাংদের সঙ্গে লড়াই, হাইতিতে নৌকায় সরিয়ে নেওয়া হলো হাজারো মানুষকে আন্তর্জাতিক" href="news/haiti-carrefour-evacuation-thousands.html">
-<img src="images/haiti-carrefour-evacuation.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/haiti-carrefour-evacuation.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>গ্যাংদের সঙ্গে লড়াই, হাইতিতে নৌকায় সরিয়ে নেওয়া হলো হাজারো মানুষকে</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="ইয়েমেনে কারাগারে বিমান হামলায় নিহত ৫৫, আহত ২৭: হুতিদের দাবি আন্তর্জাতিক" href="news/yemen-saada-prison-strike-55-killed.html">
-<img src="images/yemen-saada-strike.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/yemen-saada-strike.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>ইয়েমেনে কারাগারে বিমান হামলায় নিহত ৫৫, আহত ২৭: হুতিদের দাবি</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="নিহত চীনা অভিবাসীর বিচার দাবিতে যুক্তরাষ্ট্রজুড়ে হাজারো মানুষের বিক্ষোভ আন্তর্জাতিক" href="news/jacky-liang-rallies-us.html">
-<img src="images/jacky-liang-rally.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/jacky-liang-rally.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>নিহত চীনা অভিবাসীর বিচার দাবিতে যুক্তরাষ্ট্রজুড়ে হাজারো মানুষের বিক্ষোভ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="তেল আবিবে পাল্টাপাল্টি বিক্ষোভ, গ্রেপ্তার ৩০, আহত ৫ পুলিশ আন্তর্জাতিক" href="news/tel-aviv-rival-rallies-eisenkot.html">
-<img src="images/tel-aviv-rival-rallies.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/tel-aviv-rival-rallies.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>তেল আবিবে পাল্টাপাল্টি বিক্ষোভ, গ্রেপ্তার ৩০, আহত ৫ পুলিশ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="তেল আবিবে মহাসড়ক অবরোধ, বেন-গভিরের ওপর পুলিশের ওয়াটার ক্যানন আন্তর্জাতিক" href="news/tel-aviv-ben-gvir-water-cannon.html">
-<img src="images/tel-aviv-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/tel-aviv-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>তেল আবিবে মহাসড়ক অবরোধ, বেন-গভিরের ওপর পুলিশের ওয়াটার ক্যানন</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="জার্মানিতে কট্টর ডানপন্থী AfD-র বিরুদ্ধে ৪০ শহরে লাখো মানুষের বিক্ষোভ আন্তর্জাতিক" href="news/germany-afd-protests-130000.html">
-<img src="images/germany-afd-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/germany-afd-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>জার্মানিতে কট্টর ডানপন্থী AfD-র বিরুদ্ধে ৪০ শহরে লাখো মানুষের বিক্ষোভ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="জেলেনস্কিকে মস্কো গিয়ে শান্তি চুক্তির চাপ ট্রাম্পের, উত্তপ্ত ৫০ মিনিটের ফোনালাপ আন্তর্জাতিক" href="news/trump-presses-zelenskyy-moscow-peace-talks.html">
-<img src="images/trump-zelenskyy-call.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/trump-zelenskyy-call.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>জেলেনস্কিকে মস্কো গিয়ে শান্তি চুক্তির চাপ ট্রাম্পের, উত্তপ্ত ৫০ মিনিটের ফোনালাপ</h3>
 <div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a><a class="card" data-search="রোমে জীবনযাত্রার ব্যয় নিয়ে বিশাল বিক্ষোভ, পুলিশের জলকামান ও সংঘর্ষ আন্তর্জাতিক" href="news/rome-protest-water-cannon-clashes.html">
-<img src="images/rome-protest.jpg" alt="" loading="lazy"><div class="pad">
+<span class="thumb"><img src="images/rome-protest.jpg" alt="" loading="lazy"></span><div class="pad">
 <span class="cat">আন্তর্জাতিক</span><h3>রোমে জীবনযাত্রার ব্যয় নিয়ে বিশাল বিক্ষোভ, পুলিশের জলকামান ও সংঘর্ষ</h3>
-<div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a></div><h2 class="sect" id="politics">রাজনীতি</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="economy">অর্থনীতি</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="sports">খেলাধুলা</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="entertainment">বিনোদন</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="opinion">মতামত</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="video">ভিডিও</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div></main>
+<div class="meta">রবিবার, ১৩ ডিসেম্বর, ২০২৬</div></div></a></div><h2 class="sect" id="politics">রাজনীতি</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="economy">অর্থনীতি</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="sports">খেলাধুলা</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="entertainment">বিনোদন</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="opinion">মতামত</h2><div class="empty">এই বিভাগের খবর শীঘ্রই আসছে।</div><h2 class="sect" id="video">ভিডিও</h2><div class="grid"><a class="card" data-search="ভিডিও: ২২ হাজার ফুট ওপরে রহস্যময় বস্তু ভূপাতিত করল বাংলাদেশ বিমানবাহিনী ভিডিও" href="news/ufo-news-video.html">
+<span class="thumb"><img src="images/ufo.jpg" alt="" loading="lazy"><span class="playbadge">▶</span></span><div class="pad">
+<span class="cat">ভিডিও</span><h3>ভিডিও: ২২ হাজার ফুট ওপরে রহস্যময় বস্তু ভূপাতিত করল বাংলাদেশ বিমানবাহিনী</h3>
+<div class="meta">শনিবার, ১২ ডিসেম্বর, ২০২৬</div></div></a></div></main>
 <footer><div class="cols">
 <div><h4>নিউজ বাংলা</h4><p>সবার আগে, সঠিক খবর। দেশ-বিদেশের সর্বশেষ সংবাদ, যাচাই করে প্রতিদিন।</p></div>
 <div><h4>বিভাগ</h4><a href="index.html#bangladesh">বাংলাদেশ</a><a href="index.html#world">বিশ্ব</a><a href="index.html#politics">রাজনীতি</a><a href="index.html#economy">অর্থনীতি</a><a href="index.html#sports">খেলাধুলা</a></div>
