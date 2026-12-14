@@ -110,6 +110,13 @@ def nav(root):
 
 def page(title, body, root='', desc=None, ogimg=None, url=None):
     desc = desc or 'নিউজ বাংলা — সবার আগে, সঠিক খবর। দেশ-বিদেশের সর্বশেষ সংবাদ, যাচাই করে প্রতিদিন।'
+    # Free visitor analytics (added 2026-12-14 at Nasir's request):
+    # 1) Vercel Web Analytics script (counts once enabled in Vercel dashboard)
+    # 2) hitscounter.dev badge per page URL (no signup; shows today/total views)
+    page_url = url or SITE + '/'
+    counter = ('https://hitscounter.dev/api/hit?url='
+               + urllib.parse.quote(page_url, safe='')
+               + '&label=views&color=c8102e')
     og = ''
     if ogimg: og += f'<meta property="og:image" content="{SITE}/{ogimg}">'
     if url: og += f'<meta property="og:url" content="{url}">'
@@ -136,7 +143,11 @@ def page(title, body, root='', desc=None, ogimg=None, url=None):
 <div><h4>নিউজ বাংলা</h4><p>সবার আগে, সঠিক খবর। দেশ-বিদেশের সর্বশেষ সংবাদ, যাচাই করে প্রতিদিন।</p></div>
 <div><h4>বিভাগ</h4>{''.join(f'<a href="{root}index.html#{i}">{n}</a>' for n,i in CATS[1:6])}</div>
 <div><h4>আরও</h4>{''.join(f'<a href="{root}index.html#{i}">{n}</a>' for n,i in CATS[6:])}<a href="https://www.facebook.com/profile.php?id=61567924007507" target="_blank" rel="noopener">Facebook পেজ</a></div>
-</div><div class="copy">© নিউজ বাংলা — সর্বস্বত্ব সংরক্ষিত</div></footer>
+</div><div class="copy">© নিউজ বাংলা — সর্বস্বত্ব সংরক্ষিত<br>
+<span style="font-size:12px">👁 এই পেজের পাঠক (আজ / মোট):</span>
+<img src="{counter}" alt="views" height="18" style="vertical-align:middle" loading="lazy"></div></footer>
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 {JS}</body></html>"""
 
 def card(a, root=''):
