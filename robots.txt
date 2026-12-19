@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-bangla-lake.vercel.app/sitemap.xml
